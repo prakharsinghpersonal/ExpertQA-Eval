@@ -1,0 +1,1 @@
+# ExpertQA-Eval\n\n**ExpertQA: Graduate-Level Reasoning Eval - High-quality dataset evaluating advanced LLM reasoning, domain constraints, and academic factuality.**\n\n## Tech Stack\n- Python\n- LM Eval Harness\n- LLMs\n- GPT-4\n
